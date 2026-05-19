@@ -1,0 +1,38 @@
+{
+  "core_chain": [
+    "clear-writing",
+    "deslop-the-copy",
+    "writing-credibility-auditor",
+    "evidence-gate",
+    "critic-agent",
+    "reflect-critique-revise"
+  ],
+  "installed_related_skills": [
+    "critic-agent",
+    "self-critique",
+    "reflect-critique-revise",
+    "multi-model-critique",
+    "peer-review",
+    "critical-code-reviewer",
+    "iterative-code-review",
+    "self-review",
+    "task-review-workflow",
+    "design-critique",
+    "deslop-the-copy",
+    "clear-writing",
+    "writing-style-iterator",
+    "style-guide-generator",
+    "evidence-gate",
+    "evidence-gap-mapper",
+    "counter-evidence-hunter",
+    "evidence-first-research",
+    "claim-verifier",
+    "writing-credibility-auditor",
+    "evidence-url-verifier",
+    "ux-qa-gate",
+    "screenshot-ux-auditor",
+    "ux-writing",
+    "steve-krug-ux-audit",
+    "ux-baseline-check"
+  ]
+}

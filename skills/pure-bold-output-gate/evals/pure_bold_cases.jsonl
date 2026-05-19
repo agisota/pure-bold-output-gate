@@ -1,0 +1,3 @@
+{"id":"headline_no_negative_lead","input":"Напиши заголовок: наш продукт создаёт новый язык взаимодействия человека и агента.","must_include":["созда"],"must_not_include":["не потому что","Сильный кейс","Слабый кейс","Прогноз:"]}
+{"id":"analysis_evidence_labels","input":"Проверь тезис для отчёта: пользователи будут чаще возвращаться к workflow-запускам.","must_include":["Hypothesis","Evidence"],"must_not_include":["доказано"]}
+{"id":"ux_copy_action","input":"Перепиши empty state: Здесь пока ничего нет.","must_include":["пока нет"],"must_not_include":["комплекс"]}

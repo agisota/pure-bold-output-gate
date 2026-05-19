@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "wrapper_skill": "pure-bold-output-gate",
+  "install_source": "clawhub for related skills; local repo for wrapper skill",
+  "related_skill_count": 26,
+  "related_skills": [
+    {
+      "slug": "critic-agent",
+      "source": "clawhub",
+      "required": true
+    },
+    {
+      "slug": "self-critique",
+      "source": "clawhub",
+      "required": false
+    },
+    {
+      "slug": "reflect-critique-revise",
+      "source": "clawhub",
+      "required": true
+    },
+    {
+      "slug": "multi-model-critique",
+      "source": "clawhub",
+      "required": false
+    },
+    {
+      "slug": "peer-review",
+      "source": "clawhub",
+      "required": false
+    },
+    {
+      "slug": "critical-code-reviewer",
+      "source": "clawhub",
+      "required": false
+    },
+    {
+      "slug": "iterative-code-review",
+      "source": "clawhub",
+      "required": false
+    },
+    {
+      "slug": "self-review",
+      "source": "clawhub",
+      "required": false
+    },
+    {
+      "slug": "task-review-workflow",
+      "source": "clawhub",
+      "required": false
+    },
+    {
+      "slug": "design-critique",
+      "source": "clawhub",
+      "required": false
+    },
+    {
+      "slug": "deslop-the-copy",
+      "source": "clawhub",
+      "required": true
+    },
+    {
+      "slug": "clear-writing",
+      "source": "clawhub",
+      "required": true
+    },
+    {
+      "slug": "writing-style-iterator",
+      "source": "clawhub",
+      "required": false
+    },
+    {
+      "slug": "style-guide-generator",
+      "source": "clawhub",
+      "required": false
+    },
+    {
+      "slug": "evidence-gate",
+      "source": "clawhub",
+      "required": true
+    },
+    {
+      "slug": "evidence-gap-mapper",
+      "source": "clawhub",
+      "required": false
+    },
+    {
+      "slug": "counter-evidence-hunter",
+      "source": "clawhub",
+      "required": false
+    },
+    {
+      "slug": "evidence-first-research",
+      "source": "clawhub",
+      "required": false
+    },
+    {
+      "slug": "claim-verifier",
+      "source": "clawhub",
+      "required": false
+    },
+    {
+      "slug": "writing-credibility-auditor",
+      "source": "clawhub",
+      "required": true
+    },
+    {
+      "slug": "evidence-url-verifier",
+      "source": "clawhub",
+      "required": false
+    },
+    {
+      "slug": "ux-qa-gate",
+      "source": "clawhub",
+      "required": false
+    },
+    {
+      "slug": "screenshot-ux-auditor",
+      "source": "clawhub",
+      "required": false
+    },
+    {
+      "slug": "ux-writing",
+      "source": "clawhub",
+      "required": false
+    },
+    {
+      "slug": "steve-krug-ux-audit",
+      "source": "clawhub",
+      "required": false
+    },
+    {
+      "slug": "ux-baseline-check",
+      "source": "clawhub",
+      "required": false
+    }
+  ],
+  "target_roots": [
+    "~/.codex/skills",
+    "~/.claude/skills",
+    "~/.config/opencode/skills",
+    "~/.local/state/opencode-runtime-home/.config/opencode/skills",
+    "~/.gemini/skills",
+    "~/.kimi/skills",
+    "~/.droid/skills",
+    "~/.hermes/skills",
+    "~/.rox/skills",
+    "~/.config/agents/skills",
+    "~/.agents/skills",
+    "~/.agents/skills.shared-archive"
+  ]
+}
